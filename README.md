@@ -1,19 +1,21 @@
-# The World in One Day — 4 December 2026
+# The World in One Day — Friday 4 December 2026
 
-One image that sums up Friday 4 December 2026's world news: a northern-hemisphere
-world map with the day's seven biggest stories pinned where they happened,
-a photo for each story, and a two-line headline for each, plus a global
-climate story.
+One image that sums up Friday 4 December 2026's world news, laid out as a
+newspaper front page: 32 sourced stories from all six continents — 12 main
+stories with headlines and summaries (the top three with news photos),
+a "Friday in numbers" strip, a locator map with the 12 main stories pinned
+at their true coordinates, and 20 more stories in brief. Every story
+happened or was first reported on Friday 4 December 2026; a date-check
+note on the page says what was left out and why.
 
-Stories: AI vs encryption, cyber stocks surge (New York) · Russia demands
-the US free a detained Russian TV reporter, warns of retaliation
-(Washington) · Norway's Labour Party refuses to re-nominate the Nobel Peace
-Prize chief (Oslo) · Russian strikes on Dec 2 kill at least 24 across
-Ukraine (Kyiv) · Eisenkot camp discusses next coalition steps, no government
-deal reached yet (Jerusalem) · Nepal declares 3,915 flood-missing dead,
-Nepal-side confirmed toll 4,027 (Kathmandu) · Kim Jong Un makes his first
-state visit to China (Beijing) · November 2.05°C above pre-industrial,
-record El Niño into 2027 (global climate).
+Main stories: Kyiv mourns as Russian strikes kill at least 24 · Kim Jong Un
+makes first state visit to China · Nepal declares 3,915 flood-missing dead
+· Tehran: three tankers hit sea mines in Hormuz · Saudi defences down
+Houthi missile aimed at Riyadh · Kremlin airs 'transcript' of
+Macron–Burnham call · Exiled leader González returns home to Venezuela ·
+EU trims asylum pledges · Vučić's party to boycott Serbian presidential
+election · Independence riots kill 62 in Papua · Nvidia chief grilled in
+Senate over China chips · El Niño now the strongest ever recorded (UN).
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/qds123263/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
@@ -31,15 +33,15 @@ every run writes the same bytes.
 
 ## How the image was built
 
-The infographic was drawn programmatically with Pillow: title, seven photo
-speech-bubbles with leader lines, the map, and a two-column legend. The map
-is a real Mercator world map rendered from Natural Earth country polygons,
-so every red dot sits at its city's true latitude and longitude (checked
-against geocoded coordinates). Each story carries a representative news
-photo, and the legend flags are drawn at a uniform 3:2 ratio from
-high-resolution sources. The full build — every script, source photo and
-revision — is recorded in the agent session transcripts submitted with
-this entry on make.fun.
+The front page was drawn programmatically with Pillow: masthead, numbers
+strip, story cards, briefs column and footer. The locator map is a real
+Mercator world map rendered from Natural Earth country polygons, so every
+numbered dot sits at its story's true latitude and longitude. Headline
+stories were compiled from the day's reporting by the BBC, Reuters, AP,
+AFP, Euronews, Dow Jones, KCNA, the WMO and others, and cross-checked
+across sources. The full build — every script, source and revision — is
+recorded in the agent session transcripts submitted with this entry on
+make.fun.
 
 ---
 
