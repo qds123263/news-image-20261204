@@ -1,21 +1,24 @@
 # The World in One Day — Friday 4 December 2026
 
 One image that sums up Friday 4 December 2026's world news, laid out as a
-newspaper front page: 32 sourced stories from all six continents — 12 main
-stories with headlines and summaries (the top three with news photos),
-a "Friday in numbers" strip, a locator map with the 12 main stories pinned
-at their true coordinates, and 20 more stories in brief. Every story
-happened or was first reported on Friday 4 December 2026; a date-check
-note on the page says what was left out and why.
+newspaper front page: 32 sourced stories from all six continents — 13 main
+stories, every one illustrated (the top three with full illustrations, the
+rest with pictograms and data graphics), each with a dated source line and
+a status badge (CONFIRMED / OFFICIAL / CLAIM / TODAY / REPORTED), a
+"Friday in numbers" strip keyed to the story numbers, a locator map with
+the 13 main stories pinned at their true coordinates, and 19 more stories
+in brief, numbered and sourced. Every story happened or was first reported
+on Friday 4 December 2026; a date-check note on the page says what was
+left out and why.
 
-Main stories: Kyiv mourns as Russian strikes kill at least 24 · Kim Jong Un
-makes first state visit to China · Nepal declares 3,915 flood-missing dead
-· Tehran: three tankers hit sea mines in Hormuz · Saudi defences down
-Houthi missile aimed at Riyadh · Kremlin airs 'transcript' of
-Macron–Burnham call · Exiled leader González returns home to Venezuela ·
-EU trims asylum pledges · Vučić's party to boycott Serbian presidential
-election · Independence riots kill 62 in Papua · Nvidia chief grilled in
-Senate over China chips · El Niño now the strongest ever recorded (UN).
+Main stories: Kyiv holds a day of mourning for its dead · India surprises
+with a half-point rate hike to 6.00% · Nepal declares 3,915 flood-missing
+dead (toll 4,027) · Iran says more tankers hit sea mines in Hormuz · Kim
+back home by train after his China state visit · US payrolls shrink by
+6,000 · Papua unrest toll rises to 62 · Sydney swelters in 41.7°C heat ·
+General strike stops Italy's trains · Kremlin airs 'transcript' of
+Macron call · El Niño strongest ever recorded (UN) · Nvidia chief grilled
+in Senate · Saudi defences down Houthi missile.
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/qds123263/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
