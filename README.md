@@ -1,16 +1,18 @@
 # The World in One Day — Friday 4 December 2026
 
 One image that sums up Friday 4 December 2026's world news, laid out as a
-newspaper front page: 27 sourced stories from all six continents — 13 main
+newspaper front page: 23 sourced stories from all six continents — 13 main
 stories, every one illustrated, each with a dated source line and a status
 badge (CONFIRMED / OFFICIAL / CLAIM / TODAY / REPORTED), a "Friday in
 numbers" strip keyed to the story numbers, a locator map with the 13 main
-stories pinned at their true coordinates, and 14 more stories in brief,
-numbered and sourced. Every story happened or was first reported on
-Friday 4 December 2026; a date-check note on the page says what was left
-out and why. Figures were cross-checked across sources — the Kyiv toll,
-for example, is the city administration's figure for the capital (13
-killed in the 2–3 December strikes), not the larger Ukraine-wide toll.
+stories pinned at their true coordinates, and 10 more stories in brief,
+numbered and sourced. This version trades four briefs for larger type
+throughout, so every line stays legible at the size the page is read at.
+Every story happened or was first reported on Friday 4 December 2026; a
+date-check note on the page says what was left out and why. Figures were
+cross-checked across sources — the Kyiv toll, for example, is the city
+administration's figure for the capital (13 killed in the 2–3 December
+strikes), not the larger Ukraine-wide toll.
 
 Main stories: Kyiv holds a day of mourning for its 13 dead · India
 surprises with a half-point rate hike to 6.00% · Iran says more tankers
