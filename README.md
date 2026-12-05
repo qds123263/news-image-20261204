@@ -6,8 +6,14 @@ stories, every one illustrated, each with a dated source line and a status
 badge (CONFIRMED / OFFICIAL / CLAIM / TODAY / REPORTED), a "Friday in
 numbers" strip keyed to the story numbers, a locator map with the 13 main
 stories pinned at their true coordinates, and 10 more stories in brief,
-numbered and sourced. This version trades four briefs for larger type
-throughout, so every line stays legible at the size the page is read at.
+numbered and sourced. A UTC timeline strip pins the day's turning points
+(04:30 the RBI hike, 13:30 US payrolls, 19:22 missiles over Kyiv, 20:05
+TSMC's extra $100bn). The Kyiv lead follows the story into the evening:
+after the day of mourning for the 13 killed on 2–3 December, ballistic
+missiles hit the capital again, killing two. The market card is led by
+Nvidia's 7.8% fall on a reported 10-Q filing delay. Five briefs are new
+and freshly verified: the Sarov nuclear-centre blast, Yoon's cut
+sentence, TSMC, Canada's jobs report and the Tunisia boat sinking.
 Every story happened or was first reported on Friday 4 December 2026; a
 date-check note on the page says what was left out and why. Figures were
 cross-checked across sources — the Kyiv toll, for example, is the city
